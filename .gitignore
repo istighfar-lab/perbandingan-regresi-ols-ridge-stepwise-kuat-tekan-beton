@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.DS_Store
+.~lock.*
+Panduan Project Akhir ADM 2026.docx
+Document 9.pdf
+Concrete_Data.xls
